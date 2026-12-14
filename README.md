@@ -1,6 +1,7 @@
 # Jointures SQL : INNER, LEFT, RIGHT, FULL JOIN, exercices corrigés
 
 Code SQL de la vidéo ItSkillsMaker « Jointures SQL : INNER, LEFT, RIGHT, FULL JOIN (exercices corrigés) ».
+Vidéo : https://youtu.be/kNJ5RXz8JR8
 
 Une petite entreprise : 5 services, 6 employés, 3 projets. Léo n'a pas encore de service, Juridique et Achats n'ont
 encore aucun employé. Toute la différence entre les jointures, c'est ce qu'elles font de ces trois lignes.
